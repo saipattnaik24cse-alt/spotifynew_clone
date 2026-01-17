@@ -10,12 +10,12 @@ let masterSongName = document.getElementById('masterSongName');
 let songItems = Array.from(document.getElementsByClassName('songitem'));
 
 let songs = [
-    { songName: "Blinding Lights-TheWeeknd", filePath: "songs/4.mp3", coverPath: "covers/Blinding Lights - The Weeknd.jpg" },
-    { songName: "Call Out My Name-TheWeeknd", filePath: "songs/5.mp3", coverPath: "covers/Call Out My Name - The Weeknd.jpg" },
+    { songName: "Him", filePath: "songs/1.mp3", coverPath: "covers/ka.jpg" },
+    { songName: "tier1", filePath: "songs/9.mp3", coverPath: "covers/tier1.jpg" },
     { songName: "Die For You-TheWeeknd", filePath: "songs/28.mp3", coverPath: "covers/Die For You-TheWeeknd.jpg" },
     { songName: "Starboy - The Weeknd", filePath: "songs/63.mp3", coverPath: "covers/Starboy - The Weeknd.jpg" },
 
-    { songName: "Afsanay-Young Stunners", filePath: "songs/11.mp3", coverPath: "covers/Afsanay-Young Stunners.jpg" },
+    { songName: "End of the beiginning", filePath: "songs/3.mp3", coverPath: "covers/image.jpg" },
     { songName: "Agency-Young Stunners", filePath: "songs/12.mp3", coverPath: "covers/Agency-Young Stunners.jpg" },
     { songName: "Asli Hai-Young Stunners", filePath: "songs/17.mp3", coverPath: "covers/Asli Hai-Young Stunners.jpg" },
     { songName: "Don't Mind-Young Stunners", filePath: "songs/31.mp3", coverPath: "covers/Don't Mind-Young Stunners.jpg" },
